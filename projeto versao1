@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        font-family: "Chakra Petch", sans-serif;
+      }
+
+      .video-container {
+        position: relative;
+        padding-bottom: 56.25%;
+        height: 0;
+        overflow: hidden;
+        border-radius: 0.5rem;
+      }
+
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+
+    <title>Aluraflix</title>
+  </head>
+
+  <body
+    class="min-h-screen flex flex-col items-center py-8 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-black via-gray-900 to-black text-white"
+  >
+    <!-- Cabeçalho com o logo no canto superior esquerdo -->
+    <header class="w-full flex justify-start py-6 px-4">
+      <h1 class="text-blue-400 text-2xl font-bold tracking-wider">ALURAFLIX</h1>
+    </header>
+
+    <!-- Vídeo principal -->
+    <section
+      class="py-10 px-6 flex flex-col md:flex-row items-center justify-around"
+    >
+      <div class="mb-6 md:mb-0 text-center md:text-left">
+        <h2 class="text-3xl font-bold mb-2 text-white">
+          ATRAVÉS DO ARANHAVERSO
+        </h2>
+        <p class="text-gray-300 text-lg">#homem-aranha</p>
+      </div>
+      <div
+        class="w-full max-w-md border-4 border-blue-500 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300"
+      >
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/gt_fAE1Eg2Q"
+            title="Vídeo Principal"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vídeos da seção "Filmes e séries" -->
+    <section class="mt-10 px-6 w-full">
+      <h3 class="text-white text-xl font-semibold mb-6">Filmes e séries</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+        <!-- Vídeo 1 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/S72qh3_ckpA"
+              title="Vídeo 1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Vídeo 2 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/uy0MdlfnXmY"
+              title="Vídeo 2"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Vídeo 3 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/ZJsh23FNGWI"
+              title="Vídeo 3"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Vídeo 4 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/4YZuL_AlkOg"
+              title="Vídeo 4"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Vídeo 5 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/iTC65ddLe_A"
+              title="Vídeo 5"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Vídeo 6 -->
+        <div
+          class="border-4 border-blue-500 rounded-lg shadow-lg opacity-50 hover:opacity-100 hover:scale-105 transition-all duration-300"
+        >
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/wP5v8_mmmak"
+              title="Vídeo 6"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
